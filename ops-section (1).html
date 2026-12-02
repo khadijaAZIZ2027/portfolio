@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إدارة العمليات والأتمتة | خديجة عزيز</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f5f7f9;--surface:#fff;--ink:#14213d;--muted:#55627a;--line:#d5dce6;--accent:#111;--ok:#2e8b57;--warn:#d9a400;--bad:#c0392b;--dup:#e07b00}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",Tahoma,Arial,"DejaVu Sans",sans-serif;line-height:1.8;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+main{max-width:920px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 8px;line-height:1.35}
+h2{font-size:1.3rem;margin:48px 0 8px}
+.lead{color:var(--muted);margin:0 0 8px;max-width:62ch}
+.flow{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px;counter-reset:s}
+.flow li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 14px 12px;position:relative}
+.flow li::before{content:counter(s);display:block;color:var(--accent);font-weight:700;font-size:1.4rem;line-height:1.2}
+.flow b{display:block;margin-bottom:2px}
+.flow span{color:var(--muted);font-size:.9rem}
+.loop{margin-top:12px;border-inline-start:4px solid var(--accent);padding:6px 14px;color:var(--muted)}
+.wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:#111;color:#fff}
+tr:last-child td{border-bottom:0}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:8px}
+.blank{color:var(--line)}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
+.tasks{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.tasks li{min-width:0;overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;border-inline-start:4px solid var(--accent)}
+@page{size:A4;margin:14mm}
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#14213d;--muted:#55627a;--line:#d5dce6;--accent:#111;--ok:#2e8b57;--warn:#d9a400;--bad:#c0392b;--dup:#e07b00}body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}main{padding:0}.flow li,.tasks li,tr{break-inside:avoid}h2{break-after:avoid}.wrap{overflow:visible}}
+</style>
+</head>
+<body>
+<main>
+<h1>إدارة العمليات والأتمتة</h1>
+<p class="lead">نظام مراجعة آلية للفواتير والمصروفات يقارن قيود دفترة بالمستندات الممسوحة على Drive، ويوجّه كل فرع إلى الإجراء المطلوب.</p>
+
+<h2>المهام التي أتولاها</h2>
+<ul class="tasks">
+<li>إدارة متاجر إلكترونية على منصة سلة ومتابعة الطلبات والمرتجعات حتى إغلاقها</li>
+<li>أتمتة نظام مراجعة الفواتير، مع تسجيل الفواتير في برنامج دفترة</li>
+<li>أتمتة إنشاء المحتوى باستخدام أدوات الذكاء الاصطناعي</li>
+<li>إدارة المنتجات ومتابعة السلات المتروكة</li>
+<li>إدارة المحتوى وتصميم المنشورات وجدولة النشر</li>
+<li>متابعة استفسارات العملاء وشكاواهم والتأكد من معالجتها</li>
+<li>الإشراف على فريق العمل ومتابعة التزامه بالخطط</li>
+<li>إعداد تقارير دورية للإدارة</li>
+</ul>
+
+<h2>سير عمل نظام المراجعة</h2>
+<ol class="flow">
+<li><b>التسجيل</b><span>تُسجَّل الفاتورة أو المصروف في دفترة</span></li>
+<li><b>المسح والرفع</b><span>ملف واحد لكل مستند في مجلد الشهر</span></li>
+<li><b>المقارنة الآلية</b><span>الرقم والتاريخ والإجمالي والمورد</span></li>
+<li><b>التصنيف</b><span>خمس حالات بألوان واضحة</span></li>
+<li><b>التصحيح</b><span>يعالج كل فرع صفوفه في المصدر</span></li>
+<li><b>التحديث</b><span>تختفي الحالة بعد المراجعة التالية</span></li>
+</ol>
+<p class="loop">تتكرر الدورة كل شهر حتى يخلو التبويبان من الصفوف عند الإغلاق.</p>
+
+<h2>حالات المراجعة والإجراء المطلوب</h2>
+<div class="wrap"><table>
+<thead><tr><th>الحالة</th><th>المعنى</th><th>الإجراء</th></tr></thead>
+<tbody>
+<tr><td><span class="dot" style="background:var(--ok)"></span>مطابقة</td><td>العناصر الأربعة متطابقة</td><td>لا يلزم إجراء</td></tr>
+<tr><td><span class="dot" style="background:var(--warn)"></span>غير مطابقة</td><td>اختلاف في عنصر أو أكثر</td><td>مراجعة الملف مع القيد وتصحيح الأصل أو إعادة المسح</td></tr>
+<tr><td><span class="dot" style="background:var(--bad)"></span>ناقصة الممسوح</td><td>قيد بلا ملف ممسوح</td><td>مسح المستند ورفعه باسم صحيح</td></tr>
+<tr><td><span class="dot" style="background:var(--bad)"></span>ناقصة المسجل</td><td>ملف بلا قيد مطابق</td><td>تسجيل الفاتورة أو تصحيح اسم الملف</td></tr>
+<tr><td><span class="dot" style="background:var(--dup)"></span>مكررة</td><td>الملف نفسه مرفوع أكثر من مرة</td><td>حذف النسخة الزائدة</td></tr>
+</tbody></table></div>
+
+<h2>قالب تقرير أسبوعي</h2>
+<p class="lead">نموذج فارغ لهيكل التقارير التي أرفعها للإدارة. لا يحتوي أي بيانات حقيقية.</p>
+<div class="wrap"><table>
+<thead><tr><th>المؤشر</th><th>العدد</th><th>التفاصيل</th><th>ملاحظات</th></tr></thead>
+<tbody>
+<tr><td>الطلبات المستلمة</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>الطلبات المنفّذة والمغلقة</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>المرتجعات</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>استفسارات وشكاوى العملاء</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>المحتوى المنشور</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>المشكلات المفتوحة</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+<tr><td>تحسينات مقترحة</td><td class="blank">—</td><td class="blank">—</td><td class="blank">—</td></tr>
+</tbody></table></div>
+<p class="note">يُرسل التقرير في موعد ثابت أسبوعياً، وتُدرج فيه أي مشكلة مفتوحة مع الإجراء المقترح.</p>
+</main>
+</body>
+</html>
